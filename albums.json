@@ -8,7 +8,7 @@
     "releaseDate": "2012-07-23",
     "label": "Roadrunner",
     "type": "compilation",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/a/a5/SlipknotAntennastoHell.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-1.jpg",
     "barcode": "016861763725"
   },
   {
@@ -20,7 +20,7 @@
     "releaseDate": "2014-10-21",
     "label": "Roadrunner",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/3/36/5_The_Gray_Chapter_Artwork.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-2.jpg",
     "barcode": "016861754525"
   },
   {
@@ -32,7 +32,7 @@
     "releaseDate": "2008-08-26",
     "label": "Roadrunner",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/a/a9/All_Hope_is_Gone_%28original%29.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-3.jpg",
     "barcode": "016861793821"
   },
   {
@@ -44,7 +44,7 @@
     "releaseDate": "2025-11-21",
     "label": "Capitol",
     "type": "ep",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/9/92/One_More_Time_by_Aerosmith_and_Yungblud.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-4.jpg",
     "barcode": "602478983382"
   },
   {
@@ -56,7 +56,7 @@
     "releaseDate": "2025-06-20",
     "label": "Locomotion / Capitol",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/b/b1/Yungblud_-_Idols.png",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-5.png",
     "barcode": "602478045554"
   },
   {
@@ -68,7 +68,7 @@
     "releaseDate": "2022-09-02",
     "label": "Locomotion / Geffen",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/9/93/Yungblud_-_Yungblud.png",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-6.png",
     "barcode": "602445748587"
   },
   {
@@ -80,7 +80,7 @@
     "releaseDate": "2020-12-04",
     "label": "Locomotion / Geffen / Interscope",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/0/08/Yungblud_-_Weird%21.png",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-7.png",
     "barcode": "602507118006"
   },
   {
@@ -92,7 +92,7 @@
     "releaseDate": "2018-07-06",
     "label": "Locomotion / Geffen / Interscope",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/b/b5/21st_Century_Liability_%28Artwork%29.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-8.jpg",
     "barcode": "602567548201"
   },
   {
@@ -104,7 +104,7 @@
     "releaseDate": "2000-10-24",
     "label": "Warner Bros.",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/2/2a/Linkin_Park_Hybrid_Theory_Album_Cover.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-9.jpg",
     "barcode": "093624775522"
   },
   {
@@ -116,7 +116,7 @@
     "releaseDate": "1998-05-12",
     "label": "Virgin",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/3/3b/LennyKravitz.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-10.jpg",
     "barcode": "724384775827"
   },
   {
@@ -128,7 +128,7 @@
     "releaseDate": "1982-11-29",
     "label": "Epic",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/5/55/Michael_Jackson_-_Thriller.png",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-11.png",
     "barcode": "5099708593025"
   },
   {
@@ -140,7 +140,7 @@
     "releaseDate": "1991-11-21",
     "label": "Epic",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/1/11/Michaeljacksondangerous.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-12.jpg",
     "barcode": "5099746580223"
   },
   {
@@ -152,7 +152,7 @@
     "releaseDate": "1987-08-31",
     "label": "Epic",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/5/51/Michael_Jackson_-_Bad.png",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-13.png",
     "barcode": "5099745029020"
   },
   {
@@ -164,7 +164,7 @@
     "releaseDate": "1995-10-23",
     "label": "Epic",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/b/b7/Ozzy_-_Ozzmosis_Cover.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-14.jpg",
     "barcode": "5099748102225"
   },
   {
@@ -176,7 +176,7 @@
     "releaseDate": "1980-09-12",
     "label": "Jet",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/2/23/Blizzard_of_ozz.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-15.jpg",
     "barcode": "886977381829"
   },
   {
@@ -188,7 +188,7 @@
     "releaseDate": "2001-09-04",
     "label": "American / Columbia",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/6/64/SystemofaDownToxicityalbumcover.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-16.jpg",
     "barcode": "5099750153420"
   },
   {
@@ -200,7 +200,7 @@
     "releaseDate": "2026-07-17",
     "label": "Roadrunner",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/8/87/Decades-MIW.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-17.jpg",
     "barcode": "075678590146"
   },
   {
@@ -212,7 +212,7 @@
     "releaseDate": "1999-06-29",
     "label": "Roadrunner",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/4/44/Slipknot_-_Slipknot2.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-18.jpg",
     "barcode": "016861865580"
   },
   {
@@ -224,7 +224,7 @@
     "releaseDate": "2001-08-28",
     "label": "Roadrunner",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/1/1d/Slipknot_Iowa.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-19.jpg",
     "barcode": "8714221006209"
   },
   {
@@ -236,7 +236,7 @@
     "releaseDate": "1974-03-15",
     "label": "Columbia",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/7/76/Aerosmith_-_Get_Your_Wings.JPG",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-20.jpg",
     "barcode": "2067242253548"
   },
   {
@@ -248,7 +248,7 @@
     "releaseDate": "1975-04-08",
     "label": "Columbia",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/3/37/Aerosmith_-_Toys_in_the_Attic.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-21.jpg",
     "barcode": "5099708077327"
   },
   {
@@ -260,7 +260,7 @@
     "releaseDate": "1976-05-13",
     "label": "Columbia",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/8/87/Aerosmith_-_Rocks.JPG",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-22.jpg",
     "barcode": "2040419776590"
   },
   {
@@ -272,7 +272,7 @@
     "releaseDate": "1987-08-25",
     "label": "Geffen",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/9/9b/Aerosmith_-_Permanent_Vacation.JPG",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-23.jpg",
     "barcode": "075592416225"
   },
   {
@@ -284,7 +284,7 @@
     "releaseDate": "1989-09-12",
     "label": "Geffen",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/2/20/Aerosmith_Pump.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-24.jpg",
     "barcode": "720642425428"
   },
   {
@@ -296,7 +296,7 @@
     "releaseDate": "2003-03-25",
     "label": "Warner Bros. / Machine Shop",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/0/0c/Linkin_Park_Meteora_Album_Cover.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-25.jpg",
     "barcode": "093624846321"
   },
   {
@@ -308,7 +308,7 @@
     "releaseDate": "2007-05-14",
     "label": "Warner Bros. / Machine Shop",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/7/7a/Minutes_to_Midnight_cover.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-26.jpg",
     "barcode": "2050158991727"
   },
   {
@@ -320,7 +320,7 @@
     "releaseDate": "2010-09-08",
     "label": "Warner Bros. / Machine Shop",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/a/af/A_Thousand_Suns_Cover2.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-27.jpg",
     "barcode": "093624962847"
   },
   {
@@ -332,7 +332,7 @@
     "releaseDate": "2024-11-15",
     "label": "Warner / Machine Shop",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/9/90/Linkin_Park_-_From_Zero.png",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-28.png",
     "barcode": "093624839842"
   },
   {
@@ -344,7 +344,7 @@
     "releaseDate": "1989-09-06",
     "label": "Virgin",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/0/03/Lenny_Kravitz-Let_Love_Rule_%28album_cover%29.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-29.jpg",
     "barcode": "5012981697822"
   },
   {
@@ -356,7 +356,7 @@
     "releaseDate": "1991-04-02",
     "label": "Virgin",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/8/88/Lenny_Kravitz-Mama_Said_%28album_cover%29.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-30.jpg",
     "barcode": "5012981773120"
   },
   {
@@ -368,7 +368,7 @@
     "releaseDate": "1993-03-09",
     "label": "Virgin",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/0/0f/Lenny_Kravitz-Are_You_Gonna_Go_My_Way.gif",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-31.gif",
     "barcode": "077778698425"
   },
   {
@@ -380,7 +380,7 @@
     "releaseDate": "1995-09-12",
     "label": "Virgin",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/5/53/Lenny_Kravitz_Circus_album_cover.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-32.jpg",
     "barcode": "2017268678061"
   },
   {
@@ -392,7 +392,7 @@
     "releaseDate": "1979-08-10",
     "label": "Epic",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/f/f6/Off_the_wall.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-33.jpg",
     "barcode": "5099708346829"
   },
   {
@@ -404,7 +404,7 @@
     "releaseDate": "1995-06-20",
     "label": "Epic / MJJ",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/3/35/MJ-HIStory.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-34.jpg",
     "barcode": "5099747470929"
   },
   {
@@ -416,7 +416,7 @@
     "releaseDate": null,
     "label": "Jet",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/4/44/Ozzy_Osbourne_Diary_of_a_Madman.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-35.jpg",
     "barcode": "2077636054941"
   },
   {
@@ -428,7 +428,7 @@
     "releaseDate": "1991-09-17",
     "label": "Epic",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/3/35/Ozzy_Osbourne_-_No_More_Tears.JPG",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-36.jpg",
     "barcode": "5099746785925"
   },
   {
@@ -440,7 +440,7 @@
     "releaseDate": "2022-09-09",
     "label": "Epic",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/5/59/OzzyOsbournePatientNumber9.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-37.jpg",
     "barcode": "194399328125"
   },
   {
@@ -452,7 +452,7 @@
     "releaseDate": "1998-06-30",
     "label": "American / Columbia",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/b/bc/System_of_a_down.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-38.jpg",
     "barcode": "5099749120921"
   },
   {
@@ -464,7 +464,7 @@
     "releaseDate": "2002-11-26",
     "label": "American / Columbia",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/StealThisAlbum.png",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-39.png",
     "barcode": "5099751024828"
   },
   {
@@ -476,7 +476,7 @@
     "releaseDate": "2005-05-17",
     "label": "American / Columbia",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/0/02/Mezmerize-LP.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-40.jpg",
     "barcode": "2073728189508"
   },
   {
@@ -488,7 +488,7 @@
     "releaseDate": "2005-11-22",
     "label": "American / Columbia",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/9/9a/System_Of_A_Down-Hypnotize.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-41.jpg",
     "barcode": "828767261126"
   },
   {
@@ -500,7 +500,7 @@
     "releaseDate": "2012-11-13",
     "label": "Fearless",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/d/da/Motionless_in_white_infamous.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-42.jpg",
     "barcode": "825646554676"
   },
   {
@@ -512,7 +512,7 @@
     "releaseDate": "2014-09-16",
     "label": "Fearless",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/e/ea/Motionless_in_white_reincarnate.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-43.jpg",
     "barcode": "714753020023"
   },
   {
@@ -524,7 +524,7 @@
     "releaseDate": "2019-06-07",
     "label": "Roadrunner",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/b/b1/DisguiseMIWcover.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-44.jpg",
     "barcode": "016861740726"
   },
   {
@@ -536,7 +536,7 @@
     "releaseDate": "2022-06-10",
     "label": "Roadrunner",
     "type": "studio",
-    "coverUrl": "https://upload.wikimedia.org/wikipedia/en/f/f0/MIWScoring.jpg",
+    "coverUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/album-45.jpg",
     "barcode": "075678636530"
   }
 ]

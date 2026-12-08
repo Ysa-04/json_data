@@ -6,7 +6,7 @@
     "country": "Verenigde Staten",
     "activeSince": 1995,
     "bio": "Metalband uit Des Moines, Iowa, bekend om hun maskers, overalls en chaotische liveshows met negen bandleden.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Slipknot_performing_live_in_the_O2_Arena_on_December_21%2C_2024_-_Pic_1_%28cropped%29.jpg"
+    "imageUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/artist-1.jpg"
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "country": "Verenigd Koninkrijk",
     "activeSince": 2017,
     "bio": "Artiestennaam van Dominic Harrison uit Doncaster. Mengt punk, rock en pop en staat bekend om zijn energieke shows en zijn community van fans.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Yungblud_2019_by_Glenn_Francis_%283x4_cropped%29.jpg"
+    "imageUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/artist-2.jpg"
   },
   {
     "id": 3,
@@ -24,7 +24,7 @@
     "country": "Verenigde Staten",
     "activeSince": 1970,
     "bio": "Rockband uit Boston rond zanger Steven Tyler en gitarist Joe Perry, een van de best verkopende Amerikaanse rockbands ooit.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Aerosmith_member.png"
+    "imageUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/artist-3.png"
   },
   {
     "id": 4,
@@ -33,7 +33,7 @@
     "country": "Verenigde Staten",
     "activeSince": 1996,
     "bio": "Band uit Californië die rap, metal en elektronica mengt. Na de dood van Chester Bennington in 2017 keerde de band in 2024 terug met zangeres Emily Armstrong.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Linkin_Park_-_From_Zero_Lead_Press_Photo_-_James_Minchin_III.jpg"
+    "imageUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/artist-4.jpg"
   },
   {
     "id": 5,
@@ -42,7 +42,7 @@
     "country": "Verenigde Staten",
     "activeSince": 1989,
     "bio": "Zanger en multi-instrumentalist uit New York die rock, funk, soul en psychedelica combineert in een retro geluid.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Untold_2024_-_Lenny_Kravitz_56.jpg"
+    "imageUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/artist-5.jpg"
   },
   {
     "id": 6,
@@ -51,7 +51,7 @@
     "country": "Verenigde Staten",
     "activeSince": 1964,
     "bio": "De 'King of Pop'. Begon bij de Jackson 5 en werd solo een wereldster. Thriller is het best verkochte album aller tijden. Overleden in 2009.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg"
+    "imageUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/artist-6.jpg"
   },
   {
     "id": 7,
@@ -60,7 +60,7 @@
     "country": "Verenigd Koninkrijk",
     "activeSince": 1968,
     "bio": "De 'Prince of Darkness'. Zanger van Black Sabbath en daarna een succesvolle solocarrière vanaf 1980. Overleden in juli 2025.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ozzy_Osbourne_in_1970_%28medium-sized_crop%29.jpg"
+    "imageUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/artist-7.jpg"
   },
   {
     "id": 8,
@@ -69,7 +69,7 @@
     "country": "Verenigde Staten",
     "activeSince": 1994,
     "bio": "Band uit Los Angeles met Armeense roots, bekend om snelle stijlwissels, politieke teksten en de stem van Serj Tankian.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/System_of_a_Down_live_in_Mexico_2026.jpg"
+    "imageUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/artist-8.jpg"
   },
   {
     "id": 9,
@@ -78,6 +78,6 @@
     "country": "Verenigde Staten",
     "activeSince": 2005,
     "bio": "Band uit Scranton, Pennsylvania, rond zanger Chris Motionless. Combineert metalcore met gothic- en industriële invloeden.",
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Motionless_in_White_-_Rock_am_Ring_2017-AL2878.jpg"
+    "imageUrl": "https://raw.githubusercontent.com/Ysa-04/json_data/main/assets/artist-9.jpg"
   }
 ]
