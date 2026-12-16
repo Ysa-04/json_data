@@ -1,0 +1,421 @@
+[
+  {
+    "username": "ysa",
+    "email": "ysa@groovevault.test",
+    "password": "GrooveDemo123!",
+    "avatar": "ysa",
+    "collection": [
+      {
+        "albumId": 42,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 43,
+        "status": "owned",
+        "isFavorite": true
+      },
+      {
+        "albumId": 44,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 45,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 9,
+        "status": "owned",
+        "isFavorite": true
+      },
+      {
+        "albumId": 25,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 19,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 17,
+        "status": "wishlist",
+        "isFavorite": false
+      },
+      {
+        "albumId": 26,
+        "status": "wishlist",
+        "isFavorite": false
+      },
+      {
+        "albumId": 2,
+        "status": "wishlist",
+        "isFavorite": false
+      }
+    ],
+    "reviews": [
+      {
+        "albumId": 43,
+        "rating": 5,
+        "text": "Mijn favoriete MIW-plaat. Van begin tot eind zwaar en duister, precies wat ik zoek.",
+        "date": "2026-11-20"
+      },
+      {
+        "albumId": 9,
+        "rating": 5,
+        "text": "Klassieker. Na al die jaren klinkt hij nog altijd even fris.",
+        "date": "2026-11-28"
+      },
+      {
+        "albumId": 45,
+        "rating": 4,
+        "text": "Sterke drums en veel afwisseling. Een paar nummers minder had ook gemogen.",
+        "date": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "username": "vinylvos",
+    "email": "vinylvos@groovevault.test",
+    "password": "GrooveDemo123!",
+    "avatar": "vinylvos",
+    "collection": [
+      {
+        "albumId": 21,
+        "status": "owned",
+        "isFavorite": true
+      },
+      {
+        "albumId": 22,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 24,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 15,
+        "status": "owned",
+        "isFavorite": true
+      },
+      {
+        "albumId": 35,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 31,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 11,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 20,
+        "status": "wishlist",
+        "isFavorite": false
+      },
+      {
+        "albumId": 36,
+        "status": "wishlist",
+        "isFavorite": false
+      },
+      {
+        "albumId": 29,
+        "status": "wishlist",
+        "isFavorite": false
+      }
+    ],
+    "reviews": [
+      {
+        "albumId": 21,
+        "rating": 5,
+        "text": "Mijn lp is al veertig jaar oud en speelt nog altijd perfect. Pure rock-'n-roll.",
+        "date": "2026-11-12"
+      },
+      {
+        "albumId": 15,
+        "rating": 5,
+        "text": "De gitaren op deze plaat zijn ongelooflijk. Moet je op vinyl horen.",
+        "date": "2026-11-19"
+      },
+      {
+        "albumId": 31,
+        "rating": 4,
+        "text": "Lekker rauw en funky. Ideaal om op zondagochtend op te zetten.",
+        "date": "2026-12-02"
+      },
+      {
+        "albumId": 11,
+        "rating": 4,
+        "text": "Iedereen kent hem, maar de volledige plaat beluisteren blijft een feest.",
+        "date": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "username": "metalmarie",
+    "email": "metalmarie@groovevault.test",
+    "password": "GrooveDemo123!",
+    "avatar": "metalmarie",
+    "collection": [
+      {
+        "albumId": 16,
+        "status": "owned",
+        "isFavorite": true
+      },
+      {
+        "albumId": 38,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 40,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 41,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 18,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 19,
+        "status": "owned",
+        "isFavorite": true
+      },
+      {
+        "albumId": 3,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 9,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 39,
+        "status": "wishlist",
+        "isFavorite": false
+      },
+      {
+        "albumId": 37,
+        "status": "wishlist",
+        "isFavorite": false
+      },
+      {
+        "albumId": 43,
+        "status": "wishlist",
+        "isFavorite": false
+      }
+    ],
+    "reviews": [
+      {
+        "albumId": 16,
+        "rating": 5,
+        "text": "Chaotisch, slim en keihard tegelijk. Geen enkel zwak nummer.",
+        "date": "2026-11-15"
+      },
+      {
+        "albumId": 19,
+        "rating": 5,
+        "text": "Het donkerste en zwaarste wat ik in mijn kast heb staan. Niet voor elke dag.",
+        "date": "2026-11-26"
+      },
+      {
+        "albumId": 9,
+        "rating": 4,
+        "text": "Hiermee is mijn liefde voor metal begonnen. Nostalgie op cd.",
+        "date": "2026-12-03"
+      },
+      {
+        "albumId": 40,
+        "rating": 4,
+        "text": "Goed, maar ik luister hem liefst samen met Hypnotize, dan klopt het verhaal.",
+        "date": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "username": "cdkoning",
+    "email": "cdkoning@groovevault.test",
+    "password": "GrooveDemo123!",
+    "avatar": "cdkoning",
+    "collection": [
+      {
+        "albumId": 11,
+        "status": "owned",
+        "isFavorite": true
+      },
+      {
+        "albumId": 13,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 12,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 33,
+        "status": "owned",
+        "isFavorite": true
+      },
+      {
+        "albumId": 10,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 30,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 7,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 34,
+        "status": "wishlist",
+        "isFavorite": false
+      },
+      {
+        "albumId": 5,
+        "status": "wishlist",
+        "isFavorite": false
+      },
+      {
+        "albumId": 16,
+        "status": "wishlist",
+        "isFavorite": false
+      }
+    ],
+    "reviews": [
+      {
+        "albumId": 11,
+        "rating": 5,
+        "text": "Perfecte popplaat. Ik heb hem op cd én op vinyl.",
+        "date": "2026-11-10"
+      },
+      {
+        "albumId": 33,
+        "rating": 5,
+        "text": "Onderschat in vergelijking met Thriller. Zo veel groove.",
+        "date": "2026-11-22"
+      },
+      {
+        "albumId": 10,
+        "rating": 3,
+        "text": "Een paar sterke singles, maar als geheel wat te lang.",
+        "date": "2026-12-01"
+      },
+      {
+        "albumId": 7,
+        "rating": 4,
+        "text": "Gekocht voor de gein, blijkt een heel energieke plaat te zijn.",
+        "date": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "username": "emonova",
+    "email": "emonova@groovevault.test",
+    "password": "GrooveDemo123!",
+    "avatar": "emonova",
+    "collection": [
+      {
+        "albumId": 6,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 7,
+        "status": "owned",
+        "isFavorite": true
+      },
+      {
+        "albumId": 8,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 5,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 44,
+        "status": "owned",
+        "isFavorite": true
+      },
+      {
+        "albumId": 28,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 9,
+        "status": "owned",
+        "isFavorite": false
+      },
+      {
+        "albumId": 4,
+        "status": "wishlist",
+        "isFavorite": false
+      },
+      {
+        "albumId": 27,
+        "status": "wishlist",
+        "isFavorite": false
+      },
+      {
+        "albumId": 17,
+        "status": "wishlist",
+        "isFavorite": false
+      }
+    ],
+    "reviews": [
+      {
+        "albumId": 7,
+        "rating": 5,
+        "text": "Mijn comfortplaat. Luid, eerlijk en een beetje rommelig, en dat is net goed.",
+        "date": "2026-11-18"
+      },
+      {
+        "albumId": 44,
+        "rating": 4,
+        "text": "Catchy en zwaar tegelijk. De refreinen blijven dagen hangen.",
+        "date": "2026-11-30"
+      },
+      {
+        "albumId": 28,
+        "rating": 4,
+        "text": "Spannend om de band zo terug te horen. Beter dan ik verwacht had.",
+        "date": "2026-12-06"
+      },
+      {
+        "albumId": 9,
+        "rating": 5,
+        "text": "Van mijn ouders geërfd en nu zelf grijs gedraaid.",
+        "date": "2026-12-12"
+      }
+    ]
+  }
+]
